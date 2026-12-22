@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="{{ '/' | relative_url }}"><span aria-hidden="true">[&thinsp;]</span> Dev Tools</a>
+    <nav aria-label="Main">
+      <a href="{{ '/#guides' | relative_url }}">Guides</a>
+      <a href="{{ '/products/notion-template/' | relative_url }}">Developer OS</a>
+      <a href="{{ '/contact/' | relative_url }}">Contact</a>
+    </nav>
+  </header>
+  <main id="main" class="{{ page.main_class | default: 'article' }}">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <span>Dev Tools &amp; Productivity Resources</span>
+    <a href="{{ site.github_profile_url }}">GitHub</a>
+  </footer>
+</body>
+</html>
