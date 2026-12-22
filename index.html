@@ -1,0 +1,32 @@
+---
+layout: default
+main_class: home
+---
+<section class="hero" aria-labelledby="home-title">
+  <div>
+    <h1 id="home-title">Dev Tools &amp;<br>Productivity Resources</h1>
+    <p>Practical guides for writing software and keeping track of the work around it.</p>
+    <a class="button" href="#guides">Browse the guides <span aria-hidden="true">↓</span></a>
+  </div>
+  <aside class="project">
+    <p class="label">Featured project</p>
+    <h2>Developer OS</h2>
+    <p>A Notion workspace for linking projects, tasks, and notes, planning the day, and reviewing the week.</p>
+    <a href="{{ '/products/notion-template/' | relative_url }}">Explore Developer OS <span aria-hidden="true">↗</span></a>
+  </aside>
+</section>
+<section class="guides" id="guides" aria-labelledby="guides-title">
+  <h2 id="guides-title">Guides</h2>
+  <div class="guide-grid">
+    <article class="guide">
+      <p class="label">Notion</p>
+      <h3><a href="{{ '/posts/how-to-use-notion-template/' | relative_url }}">How to use the Developer OS Notion template</a></h3>
+      <p>Set up a project, link a task to it, and make the Daily Planner part of your routine.</p>
+    </article>
+    <article class="guide">
+      <p class="label">C# and .NET</p>
+      <h3><a href="{{ '/posts/practical-csharp-snippets/' | relative_url }}">Practical C# snippets for everyday development</a></h3>
+      <p>Examples of input validation, cancellable HTTP calls, and bounded asynchronous work.</p>
+    </article>
+  </div>
+</section>
